@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modded_inputs>
+    <inputs>
+        <actions>
+            <input name="UAHFUp" loc="Raise forks"/>
+            <input name="UAHFDown" loc="Lower forks"/>
+            <input name="UAHFForward" loc="Tilt mast forward"/>
+            <input name="UAHFBack" loc="Tilt mast back"/>
+            <input name="UAHFCouple" loc="Pick up or set down freight"/>
+        </actions>
+        <sorting name="hivehf" loc="DayZ Industrial - Hydraulics and freight">
+            <input name="UAHFUp"/>
+            <input name="UAHFDown"/>
+            <input name="UAHFForward"/>
+            <input name="UAHFBack"/>
+            <input name="UAHFCouple"/>
+        </sorting>
+    </inputs>
+    <preset>
+        <input name="UAHFUp"><btn name="kPrior"/></input>
+        <input name="UAHFDown"><btn name="kNext"/></input>
+        <input name="UAHFForward"><btn name="kI"/></input>
+        <input name="UAHFBack"><btn name="kK"/></input>
+        <input name="UAHFCouple"><btn name="kO"/></input>
+    </preset>
+</modded_inputs>

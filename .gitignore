@@ -1,0 +1,4 @@
+build/
+tmp/
+assets/*.pbo
+__pycache__/
